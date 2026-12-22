@@ -1,7 +1,7 @@
 #include <Arduino.h>
 
 const int pinHall = 27; // Pin D27 en la ESP32 (conectado al pin 3 derecho del 41F)
-const int pinLed = 2;   // LED azul integrado en la ESP32
+const int pinLed = 25;   // LED azul integrado en la ESP32
 
 int estadoAnterior = HIGH;
 
